@@ -1,0 +1,118 @@
+{
+  "split": "test",
+  "accuracy": 0.899669,
+  "macro_f1": 0.899691,
+  "weighted_f1": 0.899836,
+  "macro_precision": 0.900501,
+  "macro_recall": 0.899364,
+  "per_class_report": {
+    "Electricity": {
+      "precision": 0.958041958041958,
+      "recall": 0.9072847682119205,
+      "f1-score": 0.9319727891156463,
+      "support": 151.0
+    },
+    "Food": {
+      "precision": 0.8597560975609756,
+      "recall": 0.9096774193548387,
+      "f1-score": 0.8840125391849529,
+      "support": 155.0
+    },
+    "Healthcare": {
+      "precision": 0.8926174496644296,
+      "recall": 0.8926174496644296,
+      "f1-score": 0.8926174496644296,
+      "support": 149.0
+    },
+    "Road & Transport": {
+      "precision": 0.89171974522293,
+      "recall": 0.89171974522293,
+      "f1-score": 0.89171974522293,
+      "support": 157.0
+    },
+    "Waste": {
+      "precision": 0.9276315789473685,
+      "recall": 0.9337748344370861,
+      "f1-score": 0.9306930693069307,
+      "support": 151.0
+    },
+    "Water": {
+      "precision": 0.8732394366197183,
+      "recall": 0.8611111111111112,
+      "f1-score": 0.8671328671328671,
+      "support": 144.0
+    },
+    "accuracy": 0.8996692392502756,
+    "macro avg": {
+      "precision": 0.9005010443428966,
+      "recall": 0.8993642213337193,
+      "f1-score": 0.8996914099379595,
+      "support": 907.0
+    },
+    "weighted avg": {
+      "precision": 0.9004910452928103,
+      "recall": 0.8996692392502756,
+      "f1-score": 0.8998364069047515,
+      "support": 907.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      137,
+      3,
+      3,
+      5,
+      1,
+      2
+    ],
+    [
+      1,
+      141,
+      5,
+      3,
+      1,
+      4
+    ],
+    [
+      0,
+      6,
+      133,
+      3,
+      3,
+      4
+    ],
+    [
+      2,
+      4,
+      5,
+      140,
+      2,
+      4
+    ],
+    [
+      0,
+      0,
+      1,
+      5,
+      141,
+      4
+    ],
+    [
+      3,
+      10,
+      2,
+      1,
+      4,
+      124
+    ]
+  ],
+  "label_names": [
+    "Electricity",
+    "Food",
+    "Healthcare",
+    "Road & Transport",
+    "Waste",
+    "Water"
+  ],
+  "n_samples": 907
+}

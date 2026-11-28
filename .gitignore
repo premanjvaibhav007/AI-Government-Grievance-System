@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments & Virtualenv
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Large Model Weights (> 100MB rejected by GitHub)
+*.safetensors
+*.bin
+
+# Hugging Face & PyTorch Caches
+.cache/
+hf_cache/
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java & Maven
+backend/target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Databases (schema is tracked in database/schema.sql)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# IDEs & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Test coverage & logs
+coverage/
+*.log

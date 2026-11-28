@@ -1,0 +1,170 @@
+
+# ============================================================
+# AI Government Grievance System — Master Configuration
+# ============================================================
+
+project:
+  name: "AI-Based Government Grievance Classification and Intelligent Priority Prediction System"
+  version: "1.0.0"
+  random_seed: 42
+
+# ── Data paths ──────────────────────────────────────────────
+data:
+  raw:
+    nyc311: "data/raw/nyc311/original_download.csv"
+    banglapsg: "data/raw/banglapsg/BanglaPSG-Grievance-Dataset.xlsx"
+  processed:
+    nyc311: "data/processed/nyc311"
+    banglapsg: "data/processed/banglapsg"
+  interim:
+    nyc311: "data/interim/nyc311"
+    banglapsg: "data/interim/banglapsg"
+
+# ── NYC 311 settings ────────────────────────────────────────
+nyc311:
+  api_url: "https://data.cityofnewyork.us/resource/erm2-nwe9.json"
+  sample_size: 20000
+  max_sample_size: 50000
+  batch_size: 1000
+  text_column: "complaint_text"      # composite: complaint_type + ": " + descriptor
+  label_column: "complaint_type"
+  min_class_freq: 100                # drop classes with fewer than this many samples
+  # Selected categories after inspection
+  selected_categories:
+    - "Illegal Parking"
+    - "HEAT/HOT WATER"
+    - "Noise - Residential"
+    - "UNSANITARY CONDITION"
+    - "Blocked Driveway"
+    - "Noise - Street/Sidewalk"
+    - "Street Condition"
+    - "PLUMBING"
+    - "Abandoned Vehicle"
+    - "Water Maintenance"
+    - "Street Light Condition"
+    - "Dirty Condition"
+    - "WATER LEAK"
+    - "Illegal Dumping"
+
+# ── BanglaPSG settings ──────────────────────────────────────
+banglapsg:
+  text_column: "Grievance Text"
+  category_column: "Category"
+  severity_column: "Severity"
+  severity_map:
+    Low: 0
+    Medium: 1
+    High: 2
+
+# ── Train / Val / Test splits ───────────────────────────────
+splits:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+# ── TF-IDF settings ─────────────────────────────────────────
+tfidf:
+  max_features: 50000
+  ngram_range: [1, 2]
+  min_df: 2
+  max_df: 0.95
+  sublinear_tf: true
+
+# ── Logistic Regression ─────────────────────────────────────
+logistic_regression:
+  C: 5.0
+  max_iter: 1000
+  solver: "lbfgs"
+  multi_class: "auto"
+
+# ── Linear SVM ──────────────────────────────────────────────
+svm:
+  C: 1.0
+  max_iter: 2000
+
+# ── CNN settings ────────────────────────────────────────────
+cnn:
+  max_vocab_size: 50000
+  max_seq_len: 128
+  embedding_dim: 128
+  num_filters: 128
+  kernel_sizes: [3, 4, 5]
+  dropout: 0.5
+  batch_size: 64
+  epochs: 15
+  learning_rate: 0.001
+  patience: 3
+
+# ── BERT / Transformer settings ─────────────────────────────
+bert:
+  nyc311_model: "distilbert-base-uncased"
+  banglapsg_model: "ai4bharat/indic-bert"
+  max_seq_len: 128
+  batch_size: 16
+  epochs: 5
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  gradient_accumulation_steps: 2
+  fp16: true
+  patience: 2
+
+# ── NLI settings ────────────────────────────────────────────
+nli:
+  english_model: "cross-encoder/nli-deberta-v3-small"
+  multilingual_model: "joeddav/xlm-roberta-large-xnli"
+  batch_size: 16
+  entailment_threshold: 0.5
+  # Urgency hypotheses
+  hypotheses:
+    high:
+      - "This complaint describes an immediate threat to public safety."
+      - "This complaint requires urgent emergency response."
+      - "This complaint reports a dangerous or life-threatening condition."
+    medium:
+      - "This complaint describes a serious infrastructure problem requiring prompt attention."
+      - "This complaint reports a significant public service disruption."
+    low:
+      - "This complaint describes a routine public service issue."
+      - "This complaint describes a minor inconvenience that can be handled through normal scheduling."
+
+# ── Priority scoring ────────────────────────────────────────
+priority:
+  urgency_weight: 0.70
+  density_weight: 0.30
+  urgency_scores:
+    High: 3
+    Medium: 2
+    Low: 1
+  density_scores:
+    MANHATTAN: 3
+    BROOKLYN: 2
+    QUEENS: 2
+    BRONX: 2
+    STATEN ISLAND: 1
+    Unspecified: 1
+  thresholds:
+    p1: 2.5
+    p2: 1.5
+
+# ── Saved model paths ───────────────────────────────────────
+models:
+  dir: "ml/saved_models"
+
+# ── Results paths ───────────────────────────────────────────
+results:
+  dir: "results"
+  baselines: "results/baselines"
+  cnn: "results/cnn"
+  bert: "results/bert"
+  hybrid: "results/hybrid"
+  nli: "results/nli"
+  priority: "results/priority"
+  reports: "results/reports"
+
+# ── FastAPI settings ─────────────────────────────────────────
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+

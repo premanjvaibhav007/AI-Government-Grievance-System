@@ -1,0 +1,68 @@
+{
+  "split": "test",
+  "accuracy": 0.364,
+  "macro_f1": 0.344131,
+  "weighted_f1": 0.353291,
+  "macro_precision": 0.357997,
+  "macro_recall": 0.356868,
+  "per_class_report": {
+    "Low": {
+      "precision": 0.31645569620253167,
+      "recall": 0.1773049645390071,
+      "f1-score": 0.22727272727272727,
+      "support": 141.0
+    },
+    "Medium": {
+      "precision": 0.42702702702702705,
+      "recall": 0.38349514563106796,
+      "f1-score": 0.4040920716112532,
+      "support": 206.0
+    },
+    "High": {
+      "precision": 0.3305084745762712,
+      "recall": 0.5098039215686274,
+      "f1-score": 0.40102827763496146,
+      "support": 153.0
+    },
+    "accuracy": 0.364,
+    "macro avg": {
+      "precision": 0.35799706593527664,
+      "recall": 0.35686801057956746,
+      "f1-score": 0.34413102550631397,
+      "support": 500.0
+    },
+    "weighted avg": {
+      "precision": 0.36631123468458804,
+      "recall": 0.364,
+      "f1-score": 0.3532914955510436,
+      "support": 500.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      25,
+      52,
+      64
+    ],
+    [
+      33,
+      79,
+      94
+    ],
+    [
+      21,
+      54,
+      78
+    ]
+  ],
+  "label_names": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "n_samples": 500,
+  "dataset": "banglapsg",
+  "is_gold_standard": true,
+  "model_used": "symanto/xlm-roberta-base-snli-mnli-anli-xnli",
+  "uncertainty_rate": 0.748
+}

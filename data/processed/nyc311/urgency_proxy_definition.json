@@ -1,0 +1,19 @@
+{
+  "NOTE": "These are PROXY labels derived from complaint type, NOT human-annotated urgency.",
+  "map": {
+    "HEAT/HOT WATER": "High",
+    "WATER LEAK": "High",
+    "Street Light Condition": "High",
+    "Noise - Residential": "Medium",
+    "Noise - Street/Sidewalk": "Medium",
+    "UNSANITARY CONDITION": "Medium",
+    "PLUMBING": "Medium",
+    "Street Condition": "Medium",
+    "Water Maintenance": "Medium",
+    "Illegal Parking": "Low",
+    "Blocked Driveway": "Low",
+    "Abandoned Vehicle": "Low",
+    "Dirty Condition": "Low",
+    "Illegal Dumping": "Low"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "dataset_name": "BanglaPSG Civic Grievance Dataset (Supplementary Dataset)",
+  "total_records": 6105,
+  "duplicates": 0,
+  "columns": [
+    "No.",
+    "Grievance Text",
+    "Category",
+    "Severity"
+  ],
+  "column_stats": {
+    "No.": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "dtype": "int64"
+    },
+    "Grievance Text": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "dtype": "object"
+    },
+    "Category": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "dtype": "object"
+    },
+    "Severity": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "dtype": "object"
+    }
+  },
+  "text_column": "Grievance Text",
+  "text_statistics": {
+    "valid_text_count": 6105,
+    "char_len_min": 8,
+    "char_len_max": 762,
+    "char_len_mean": 125.78,
+    "char_len_median": 106.0,
+    "word_len_min": 2,
+    "word_len_max": 125,
+    "word_len_mean": 21.41,
+    "word_len_median": 18.0
+  },
+  "class_distributions": {
+    "Category": {
+      "Road & Transport": 1061,
+      "Food": 1036,
+      "Waste": 1015,
+      "Healthcare": 1015,
+      "Electricity": 1007,
+      "Water": 971
+    },
+    "Severity": {
+      "Medium": 2464,
+      "Low": 1988,
+      "High": 1653
+    }
+  }
+}

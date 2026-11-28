@@ -1,0 +1,187 @@
+[
+  {
+    "case": {
+      "desc": "Exploded water main flooding basement",
+      "urgency": "High",
+      "loc": "Manhattan",
+      "conf": 0.92,
+      "uncertain": false
+    },
+    "result": {
+      "priority_level": "P1",
+      "priority_score": 3.0,
+      "components": {
+        "urgency_factor": {
+          "level": "High",
+          "score": 3.0,
+          "weight": 0.7,
+          "contribution": 2.1
+        },
+        "location_density_factor": {
+          "location": "Manhattan",
+          "score": 3.0,
+          "weight": 0.3,
+          "contribution": 0.9
+        }
+      },
+      "sla": {
+        "handling_guidance": "Immediate Review (Dispatch within 2-4 hours)",
+        "target_sla_hours": 4
+      },
+      "governance": {
+        "needs_human_review": false,
+        "review_reason": "P1 requires officer confirmation",
+        "is_administrative_override": false,
+        "disclaimer": "AI triage recommendation for prioritization only; not a legally binding administrative determination."
+      }
+    }
+  },
+  {
+    "case": {
+      "desc": "Broken streetlight on quiet suburban lane",
+      "urgency": "Low",
+      "loc": "Staten Island",
+      "conf": 0.88,
+      "uncertain": false
+    },
+    "result": {
+      "priority_level": "P3",
+      "priority_score": 1.0,
+      "components": {
+        "urgency_factor": {
+          "level": "Low",
+          "score": 1.0,
+          "weight": 0.7,
+          "contribution": 0.7
+        },
+        "location_density_factor": {
+          "location": "Staten Island",
+          "score": 1.0,
+          "weight": 0.3,
+          "contribution": 0.3
+        }
+      },
+      "sla": {
+        "handling_guidance": "Normal Queue (Standard resolution schedule)",
+        "target_sla_hours": 120
+      },
+      "governance": {
+        "needs_human_review": false,
+        "review_reason": "None",
+        "is_administrative_override": false,
+        "disclaimer": "AI triage recommendation for prioritization only; not a legally binding administrative determination."
+      }
+    }
+  },
+  {
+    "case": {
+      "desc": "Exposed live electrical cable near school",
+      "urgency": "High",
+      "loc": "Bronx",
+      "conf": 0.78,
+      "uncertain": false
+    },
+    "result": {
+      "priority_level": "P1",
+      "priority_score": 2.7,
+      "components": {
+        "urgency_factor": {
+          "level": "High",
+          "score": 3.0,
+          "weight": 0.7,
+          "contribution": 2.1
+        },
+        "location_density_factor": {
+          "location": "Bronx",
+          "score": 2.0,
+          "weight": 0.3,
+          "contribution": 0.6
+        }
+      },
+      "sla": {
+        "handling_guidance": "Immediate Review (Dispatch within 2-4 hours)",
+        "target_sla_hours": 4
+      },
+      "governance": {
+        "needs_human_review": false,
+        "review_reason": "P1 requires officer confirmation",
+        "is_administrative_override": false,
+        "disclaimer": "AI triage recommendation for prioritization only; not a legally binding administrative determination."
+      }
+    }
+  },
+  {
+    "case": {
+      "desc": "Pothole on secondary road",
+      "urgency": "Medium",
+      "loc": "Queens",
+      "conf": 0.65,
+      "uncertain": false
+    },
+    "result": {
+      "priority_level": "P2",
+      "priority_score": 2.0,
+      "components": {
+        "urgency_factor": {
+          "level": "Medium",
+          "score": 2.0,
+          "weight": 0.7,
+          "contribution": 1.4
+        },
+        "location_density_factor": {
+          "location": "Queens",
+          "score": 2.0,
+          "weight": 0.3,
+          "contribution": 0.6
+        }
+      },
+      "sla": {
+        "handling_guidance": "Expedited Review (Inspection within 24-48 hours)",
+        "target_sla_hours": 48
+      },
+      "governance": {
+        "needs_human_review": false,
+        "review_reason": "None",
+        "is_administrative_override": false,
+        "disclaimer": "AI triage recommendation for prioritization only; not a legally binding administrative determination."
+      }
+    }
+  },
+  {
+    "case": {
+      "desc": "Suspicious odor near apartment",
+      "urgency": "Medium",
+      "loc": "Brooklyn",
+      "conf": 0.41,
+      "uncertain": true
+    },
+    "result": {
+      "priority_level": "P2",
+      "priority_score": 2.0,
+      "components": {
+        "urgency_factor": {
+          "level": "Medium",
+          "score": 2.0,
+          "weight": 0.7,
+          "contribution": 1.4
+        },
+        "location_density_factor": {
+          "location": "Brooklyn",
+          "score": 2.0,
+          "weight": 0.3,
+          "contribution": 0.6
+        }
+      },
+      "sla": {
+        "handling_guidance": "Expedited Review (Inspection within 24-48 hours)",
+        "target_sla_hours": 48
+      },
+      "governance": {
+        "needs_human_review": true,
+        "review_reason": "Low NLI urgency confidence",
+        "is_administrative_override": false,
+        "disclaimer": "AI triage recommendation for prioritization only; not a legally binding administrative determination."
+      }
+    }
+  }
+]

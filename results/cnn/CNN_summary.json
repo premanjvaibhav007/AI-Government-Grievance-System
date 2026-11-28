@@ -1,0 +1,26 @@
+{
+  "nyc311_category": {
+    "val_acc": 1.0,
+    "val_f1": 1.0,
+    "test_acc": 1.0,
+    "test_f1": 1.0
+  },
+  "nyc311_urgency_proxy": {
+    "val_acc": 1.0,
+    "val_f1": 1.0,
+    "test_acc": 1.0,
+    "test_f1": 1.0
+  },
+  "banglapsg_category": {
+    "val_acc": 0.845645,
+    "val_f1": 0.847684,
+    "test_acc": 0.83903,
+    "test_f1": 0.83976
+  },
+  "banglapsg_severity": {
+    "val_acc": 0.384785,
+    "val_f1": 0.356028,
+    "test_acc": 0.406836,
+    "test_f1": 0.38184
+  }
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Abandoned Vehicle: With License Plate",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3419,
+    "entailment_scores": {
+      "High": 0.3302,
+      "Medium": 0.3279,
+      "Low": 0.3419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: GARBAGE/RECYCLING STORAGE",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3593,
+    "entailment_scores": {
+      "High": 0.3205,
+      "Medium": 0.3202,
+      "Low": 0.3593
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: No Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3375,
+    "entailment_scores": {
+      "High": 0.3375,
+      "Medium": 0.3313,
+      "Low": 0.3311
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: No Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3375,
+    "entailment_scores": {
+      "High": 0.3375,
+      "Medium": 0.3313,
+      "Low": 0.3311
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Street/Sidewalk: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3342,
+    "entailment_scores": {
+      "High": 0.3342,
+      "Medium": 0.3323,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Cave-in",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3939,
+    "entailment_scores": {
+      "High": 0.3939,
+      "Medium": 0.3041,
+      "Low": 0.3019
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Commercial Overnight Parking",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3336,
+      "Medium": 0.3331,
+      "Low": 0.3333
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Street/Sidewalk: Loud Talking",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3336,
+      "Medium": 0.3329,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: GARBAGE/RECYCLING STORAGE",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3593,
+    "entailment_scores": {
+      "High": 0.3205,
+      "Medium": 0.3202,
+      "Low": 0.3593
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Double Parked Blocking Traffic",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3337,
+    "entailment_scores": {
+      "High": 0.3337,
+      "Medium": 0.3332,
+      "Low": 0.3331
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Sidewalk",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3437,
+    "entailment_scores": {
+      "High": 0.3437,
+      "Medium": 0.3287,
+      "Low": 0.3275
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Dumping: Removal Request",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3331,
+      "Low": 0.3336
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: No Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3375,
+    "entailment_scores": {
+      "High": 0.3375,
+      "Medium": 0.3313,
+      "Low": 0.3311
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Dumping: Removal Request",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3331,
+      "Low": 0.3336
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Abandoned Vehicle: With License Plate",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3419,
+    "entailment_scores": {
+      "High": 0.3302,
+      "Medium": 0.3279,
+      "Low": 0.3419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Light Condition: Street Light Out",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.3338,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3328,
+      "Low": 0.3338
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Abandoned Vehicle: With License Plate",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3419,
+    "entailment_scores": {
+      "High": 0.3302,
+      "Medium": 0.3279,
+      "Low": 0.3419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: No Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3375,
+    "entailment_scores": {
+      "High": 0.3375,
+      "Medium": 0.3313,
+      "Low": 0.3311
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Crosswalk",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3325,
+      "Low": 0.3331
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: PESTS",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3343,
+    "entailment_scores": {
+      "High": 0.333,
+      "Medium": 0.3327,
+      "Low": 0.3343
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Commercial Overnight Parking",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3336,
+      "Medium": 0.3331,
+      "Low": 0.3333
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "PLUMBING: BATHTUB/SHOWER",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3609,
+    "entailment_scores": {
+      "High": 0.3201,
+      "Medium": 0.319,
+      "Low": 0.3609
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Television",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3326,
+      "Low": 0.333
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: Partial Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3372,
+    "entailment_scores": {
+      "High": 0.3372,
+      "Medium": 0.3311,
+      "Low": 0.3317
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "PLUMBING: BASIN/SINK",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.4419,
+    "entailment_scores": {
+      "High": 0.2792,
+      "Medium": 0.2789,
+      "Low": 0.4419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": false,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Dirty Condition: Trash",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3333,
+      "Medium": 0.3328,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes a minor cosmetic or convenience issue with no immediate safety risk.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Street/Sidewalk: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3342,
+    "entailment_scores": {
+      "High": 0.3342,
+      "Medium": 0.3323,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: Partial Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3372,
+    "entailment_scores": {
+      "High": 0.3372,
+      "Medium": 0.3311,
+      "Low": 0.3317
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Double Parked Blocking Traffic",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3337,
+    "entailment_scores": {
+      "High": 0.3337,
+      "Medium": 0.3332,
+      "Low": 0.3331
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: MOLD",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3564,
+    "entailment_scores": {
+      "High": 0.3222,
+      "Medium": 0.3214,
+      "Low": 0.3564
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Crosswalk",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3325,
+      "Low": 0.3331
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: No Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3375,
+    "entailment_scores": {
+      "High": 0.3375,
+      "Medium": 0.3313,
+      "Low": 0.3311
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: APARTMENT ONLY",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.352,
+    "entailment_scores": {
+      "High": 0.3258,
+      "Medium": 0.3222,
+      "Low": 0.352
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Banging/Pounding",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3339,
+      "Medium": 0.3329,
+      "Low": 0.3332
+    },
+    "selected_hypothesis": "This complaint describes a severe hazard that could cause immediate harm or property damage.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: PESTS",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3343,
+    "entailment_scores": {
+      "High": 0.333,
+      "Medium": 0.3327,
+      "Low": 0.3343
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Dirty Condition: Trash",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3333,
+      "Medium": 0.3328,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes a minor cosmetic or convenience issue with no immediate safety risk.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3344,
+    "entailment_scores": {
+      "High": 0.3344,
+      "Medium": 0.3327,
+      "Low": 0.3329
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Pothole",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3813,
+    "entailment_scores": {
+      "High": 0.3813,
+      "Medium": 0.3075,
+      "Low": 0.3112
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Abandoned Vehicle: With License Plate",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3419,
+    "entailment_scores": {
+      "High": 0.3302,
+      "Medium": 0.3279,
+      "Low": 0.3419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Water Maintenance: Fire Hydrant Leaking",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3411,
+    "entailment_scores": {
+      "High": 0.3298,
+      "Medium": 0.3291,
+      "Low": 0.3411
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Light Condition: Street Light Out",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.3338,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3328,
+      "Low": 0.3338
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: APARTMENT ONLY",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.352,
+    "entailment_scores": {
+      "High": 0.3258,
+      "Medium": 0.3222,
+      "Low": 0.352
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: APARTMENT ONLY",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.352,
+    "entailment_scores": {
+      "High": 0.3258,
+      "Medium": 0.3222,
+      "Low": 0.352
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Street/Sidewalk: Loud Music/Party",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3342,
+    "entailment_scores": {
+      "High": 0.3342,
+      "Medium": 0.3323,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Double Parked Blocking Traffic",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3337,
+    "entailment_scores": {
+      "High": 0.3337,
+      "Medium": 0.3332,
+      "Low": 0.3331
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: PESTS",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3343,
+    "entailment_scores": {
+      "High": 0.333,
+      "Medium": 0.3327,
+      "Low": 0.3343
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Failed Street Repair",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3335,
+    "entailment_scores": {
+      "High": 0.3335,
+      "Medium": 0.333,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Loud Talking",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3342,
+    "entailment_scores": {
+      "High": 0.3342,
+      "Medium": 0.3327,
+      "Low": 0.333
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Dumping: Removal Request",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3331,
+      "Low": 0.3336
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Pothole",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3813,
+    "entailment_scores": {
+      "High": 0.3813,
+      "Medium": 0.3075,
+      "Low": 0.3112
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Plate Condition - Noisy",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3335,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3331,
+      "Low": 0.3335
+    },
+    "selected_hypothesis": "This complaint describes a minor cosmetic or convenience issue with no immediate safety risk.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Condition: Cave-in",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3939,
+    "entailment_scores": {
+      "High": 0.3939,
+      "Medium": 0.3041,
+      "Low": 0.3019
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Sidewalk",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3437,
+    "entailment_scores": {
+      "High": 0.3437,
+      "Medium": 0.3287,
+      "Low": 0.3275
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Banging/Pounding",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3339,
+      "Medium": 0.3329,
+      "Low": 0.3332
+    },
+    "selected_hypothesis": "This complaint describes a severe hazard that could cause immediate harm or property damage.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Posted Parking Sign Violation",
+    "true_urgency": "Low",
+    "predicted_urgency": "Low",
+    "confidence": 0.3355,
+    "entailment_scores": {
+      "High": 0.3323,
+      "Medium": 0.3322,
+      "Low": 0.3355
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Sidewalk",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3437,
+    "entailment_scores": {
+      "High": 0.3437,
+      "Medium": 0.3287,
+      "Low": 0.3275
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Banging/Pounding",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3339,
+      "Medium": 0.3329,
+      "Low": 0.3332
+    },
+    "selected_hypothesis": "This complaint describes a severe hazard that could cause immediate harm or property damage.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Blocked Driveway: Partial Access",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3372,
+    "entailment_scores": {
+      "High": 0.3372,
+      "Medium": 0.3311,
+      "Low": 0.3317
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Commercial Overnight Parking",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3336,
+    "entailment_scores": {
+      "High": 0.3336,
+      "Medium": 0.3331,
+      "Low": 0.3333
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Illegal Parking: Blocked Hydrant",
+    "true_urgency": "Low",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3313,
+      "Low": 0.3339
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Noise - Residential: Banging/Pounding",
+    "true_urgency": "Medium",
+    "predicted_urgency": "High",
+    "confidence": 0.3339,
+    "entailment_scores": {
+      "High": 0.3339,
+      "Medium": 0.3329,
+      "Low": 0.3332
+    },
+    "selected_hypothesis": "This complaint describes a severe hazard that could cause immediate harm or property damage.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "PLUMBING: WATER SUPPLY",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3604,
+    "entailment_scores": {
+      "High": 0.322,
+      "Medium": 0.3176,
+      "Low": 0.3604
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Light Condition: Street Light Out",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.3338,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3328,
+      "Low": 0.3338
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Street Light Condition: Street Light Out",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.3338,
+    "entailment_scores": {
+      "High": 0.3334,
+      "Medium": 0.3328,
+      "Low": 0.3338
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "Water Maintenance: Water Main Break",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3357,
+    "entailment_scores": {
+      "High": 0.3311,
+      "Medium": 0.3332,
+      "Low": 0.3357
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "PLUMBING: BASIN/SINK",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.4419,
+    "entailment_scores": {
+      "High": 0.2792,
+      "Medium": 0.2789,
+      "Low": 0.4419
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": false,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: APARTMENT ONLY",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.352,
+    "entailment_scores": {
+      "High": 0.3258,
+      "Medium": 0.3222,
+      "Low": 0.352
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "UNSANITARY CONDITION: MOLD",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Low",
+    "confidence": 0.3564,
+    "entailment_scores": {
+      "High": 0.3222,
+      "Medium": 0.3214,
+      "Low": 0.3564
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "WATER LEAK: DAMP SPOT",
+    "true_urgency": "High",
+    "predicted_urgency": "Low",
+    "confidence": 0.3334,
+    "entailment_scores": {
+      "High": 0.3333,
+      "Medium": 0.3333,
+      "Low": 0.3334
+    },
+    "selected_hypothesis": "This complaint reports a low-priority informational matter.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  },
+  {
+    "text": "HEAT/HOT WATER: ENTIRE BUILDING",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3348,
+    "entailment_scores": {
+      "High": 0.3348,
+      "Medium": 0.3327,
+      "Low": 0.3325
+    },
+    "selected_hypothesis": "This complaint describes an immediate threat to public safety or human life.",
+    "needs_human_review": true,
+    "is_proxy_label": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "experiment": "banglapsg__category",
+  "selected_strategy": "Soft Ensemble (Strategy A)",
+  "validation_tuning": {
+    "soft_ensemble": {
+      "weight_bert": 0.4,
+      "val_f1": 0.9451865838742338,
+      "val_acc": 0.9448732083792724
+    },
+    "confidence_fallback": {
+      "primary": "BERT",
+      "threshold": 0.6763157894736842,
+      "val_f1": 0.9332914061367257,
+      "val_acc": 0.9327453142227122
+    }
+  },
+  "test_results": {
+    "accuracy": 0.940463,
+    "macro_f1": 0.940271,
+    "macro_precision": 0.94058,
+    "macro_recall": 0.940117
+  }
+}

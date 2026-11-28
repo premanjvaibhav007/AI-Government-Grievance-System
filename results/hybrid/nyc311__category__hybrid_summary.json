@@ -1,0 +1,23 @@
+{
+  "experiment": "nyc311__category",
+  "selected_strategy": "Soft Ensemble (Strategy A)",
+  "validation_tuning": {
+    "soft_ensemble": {
+      "weight_bert": 0.0,
+      "val_f1": 1.0,
+      "val_acc": 1.0
+    },
+    "confidence_fallback": {
+      "primary": "BERT",
+      "threshold": 0.3,
+      "val_f1": 1.0,
+      "val_acc": 1.0
+    }
+  },
+  "test_results": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0
+  }
+}

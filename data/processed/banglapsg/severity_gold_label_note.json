@@ -1,0 +1,8 @@
+{
+  "NOTE": "BanglaPSG severity labels (Low/Medium/High) are human-annotated gold labels. They are suitable as ground truth for NLI urgency evaluation. Do NOT confuse these with NYC 311 proxy urgency labels.",
+  "label_order": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2
+  }
+}
