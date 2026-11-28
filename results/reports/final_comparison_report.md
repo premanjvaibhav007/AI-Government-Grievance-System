@@ -16,7 +16,8 @@
 | Urgency (Proxy) | TF-IDF + Linear SVM | 1.0000 | 1.0000 | **1.0000** | **1.0000** | 1.0000 | 1.0000 |
 | Urgency (Proxy) | 1D-CNN (Multi-Kernel: 3,4,5) | 1.0000 | 1.0000 | **1.0000** | **1.0000** | 1.0000 | 1.0000 |
 | Urgency (Proxy) | Transformer (DistilBERT) | 1.0000 | 1.0000 | **1.0000** | **1.0000** | 1.0000 | 1.0000 |
-| Urgency (Proxy) | NLI Zero-Shot (DeBERTa-v3) | N/A (Zero-shot) | N/A (Zero-shot) | **0.3000** | **0.2472** | 0.2246 | 0.3366 |
+| Urgency (Proxy) | Hybrid Classifier (Soft Ensemble (Strategy A)) | 1.0000 | 1.0000 | **1.0000** | **1.0000** | 1.0000 | 1.0000 |
+| Urgency (Proxy) | NLI Zero-Shot (DeBERTa-v3) | N/A (Zero-shot) | N/A (Zero-shot) | **0.4120** | **0.2626** | 0.2288 | 0.3336 |
 
 ### 2. Supplementary Dataset: BanglaPSG Public Service Grievance (Bangla)
 
@@ -31,7 +32,8 @@
 | Severity (Gold Standard) | TF-IDF + Linear SVM | 0.4079 | 0.2802 | **0.4135** | **0.2884** | 0.4184 | 0.3605 |
 | Severity (Gold Standard) | 1D-CNN (Multi-Kernel: 3,4,5) | 0.3848 | 0.3560 | **0.4068** | **0.3818** | 0.3912 | 0.3865 |
 | Severity (Gold Standard) | Transformer (IndicBERT) | 0.4190 | 0.4019 | **0.4388** | **0.4260** | 0.4383 | 0.4251 |
-| Severity (Gold Standard) | NLI Zero-Shot (XLM-RoBERTa) | N/A (Zero-shot) | N/A (Zero-shot) | **0.3640** | **0.3441** | 0.3580 | 0.3569 |
+| Severity (Gold Standard) | Hybrid Classifier (Confidence Fallback (Strategy B, Primary=BERT)) | 0.4190 | 0.4019 | **0.4157** | **0.3974** | 0.4089 | 0.4001 |
+| Severity (Gold Standard) | NLI Zero-Shot (XLM-RoBERTa) | N/A (Zero-shot) | N/A (Zero-shot) | **0.3900** | **0.3261** | 0.3517 | 0.3596 |
 
 ### 3. Key Research Insights & Architectural Findings
 

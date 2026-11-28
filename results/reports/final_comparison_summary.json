@@ -108,6 +108,18 @@
     "Task Type": "Urgency Proxy (Keyword-derived)"
   },
   {
+    "Dataset": "NYC 311 (English)",
+    "Task": "Urgency (Proxy)",
+    "Model": "Hybrid Classifier (Soft Ensemble (Strategy A))",
+    "Val Acc": "1.0000",
+    "Val Macro-F1": "1.0000",
+    "Test Acc": "1.0000",
+    "Test Macro-F1": "1.0000",
+    "Test Precision": "1.0000",
+    "Test Recall": "1.0000",
+    "Task Type": "Urgency Proxy (Keyword-derived)"
+  },
+  {
     "Dataset": "BanglaPSG (Bangla)",
     "Task": "Complaint Category",
     "Model": "TF-IDF + Logistic Regression",
@@ -218,13 +230,25 @@
   {
     "Dataset": "BanglaPSG (Bangla)",
     "Task": "Severity (Gold Standard)",
+    "Model": "Hybrid Classifier (Confidence Fallback (Strategy B, Primary=BERT))",
+    "Val Acc": "0.4190",
+    "Val Macro-F1": "0.4019",
+    "Test Acc": "0.4157",
+    "Test Macro-F1": "0.3974",
+    "Test Precision": "0.4089",
+    "Test Recall": "0.4001",
+    "Task Type": "Human-Annotated Severity (3 classes)"
+  },
+  {
+    "Dataset": "BanglaPSG (Bangla)",
+    "Task": "Severity (Gold Standard)",
     "Model": "NLI Zero-Shot (XLM-RoBERTa)",
     "Val Acc": "N/A (Zero-shot)",
     "Val Macro-F1": "N/A (Zero-shot)",
-    "Test Acc": "0.3640",
-    "Test Macro-F1": "0.3441",
-    "Test Precision": "0.3580",
-    "Test Recall": "0.3569",
+    "Test Acc": "0.3900",
+    "Test Macro-F1": "0.3261",
+    "Test Precision": "0.3517",
+    "Test Recall": "0.3596",
     "Task Type": "Human-Annotated Severity (Gold Standard)"
   },
   {
@@ -233,10 +257,10 @@
     "Model": "NLI Zero-Shot (DeBERTa-v3)",
     "Val Acc": "N/A (Zero-shot)",
     "Val Macro-F1": "N/A (Zero-shot)",
-    "Test Acc": "0.3000",
-    "Test Macro-F1": "0.2472",
-    "Test Precision": "0.2246",
-    "Test Recall": "0.3366",
+    "Test Acc": "0.4120",
+    "Test Macro-F1": "0.2626",
+    "Test Precision": "0.2288",
+    "Test Recall": "0.3336",
     "Task Type": "Keyword-Derived Proxy Urgency"
   }
 ]

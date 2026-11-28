@@ -115,6 +115,9 @@ def init_db():
     conn = sqlite3.connect(str(DB_PATH))
     cursor = conn.cursor()
 
+    cursor.execute("PRAGMA journal_mode = WAL;")
+    cursor.execute("PRAGMA synchronous = NORMAL;")
+
     cursor.executescript("""
     CREATE TABLE IF NOT EXISTS users (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -176,6 +179,11 @@ def init_db():
         changed_at TEXT NOT NULL,
         FOREIGN KEY (complaint_id) REFERENCES complaints(id)
     );
+
+    CREATE INDEX IF NOT EXISTS idx_complaints_user ON complaints(user_id);
+    CREATE INDEX IF NOT EXISTS idx_complaints_status ON complaints(status);
+    CREATE INDEX IF NOT EXISTS idx_complaint_preds_priority ON complaint_predictions(priority_level);
+    CREATE INDEX IF NOT EXISTS idx_complaint_preds_complaint ON complaint_predictions(complaint_id);
     """)
 
     # Seed Departments if empty

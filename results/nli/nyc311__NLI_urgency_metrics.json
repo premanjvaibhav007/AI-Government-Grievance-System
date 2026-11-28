@@ -1,58 +1,58 @@
 {
   "split": "test",
-  "accuracy": 0.3,
-  "macro_f1": 0.247226,
-  "weighted_f1": 0.247665,
-  "macro_precision": 0.224603,
-  "macro_recall": 0.336639,
+  "accuracy": 0.412,
+  "macro_f1": 0.262631,
+  "weighted_f1": 0.321217,
+  "macro_precision": 0.228829,
+  "macro_recall": 0.333596,
   "per_class_report": {
     "Low": {
-      "precision": 0.46111111111111114,
-      "recall": 0.3952380952380952,
-      "f1-score": 0.4256410256410256,
+      "precision": 0.4864864864864865,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.6206896551724138,
       "support": 210.0
     },
     "Medium": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 0.2,
+      "recall": 0.143646408839779,
+      "f1-score": 0.16720257234726688,
       "support": 181.0
     },
     "High": {
-      "precision": 0.2126984126984127,
-      "recall": 0.6146788990825688,
-      "f1-score": 0.3160377358490566,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
       "support": 109.0
     },
-    "accuracy": 0.3,
+    "accuracy": 0.412,
     "macro avg": {
-      "precision": 0.2246031746031746,
-      "recall": 0.336638998106888,
-      "f1-score": 0.2472262538300274,
+      "precision": 0.22882882882882885,
+      "recall": 0.333596421994212,
+      "f1-score": 0.2626307425065602,
       "support": 500.0
     },
     "weighted avg": {
-      "precision": 0.24003492063492063,
-      "recall": 0.3,
-      "f1-score": 0.24766545718432512,
+      "precision": 0.27672432432432437,
+      "recall": 0.412,
+      "f1-score": 0.32121698636212437,
       "support": 500.0
     }
   },
   "confusion_matrix": [
     [
-      83,
-      0,
-      127
+      180,
+      30,
+      0
     ],
     [
-      60,
-      0,
-      121
+      155,
+      26,
+      0
     ],
     [
-      37,
-      5,
-      67
+      35,
+      74,
+      0
     ]
   ],
   "label_names": [
@@ -64,5 +64,5 @@
   "dataset": "nyc311",
   "is_gold_standard": false,
   "model_used": "cross-encoder/nli-deberta-v3-small",
-  "uncertainty_rate": 0.984
+  "uncertainty_rate": 0.798
 }

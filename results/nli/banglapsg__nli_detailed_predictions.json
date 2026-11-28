@@ -3,41 +3,41 @@
     "text": "ভেজালের বিরুদ্ধে আরো কঠিন পদক্ষেপ নেওয়া উচিত",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.4225,
+    "confidence": 0.4315,
     "entailment_scores": {
-      "High": 0.4225,
-      "Medium": 0.4221,
-      "Low": 0.1555
+      "High": 0.4315,
+      "Medium": 0.3724,
+      "Low": 0.1962
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "বাড্ডা লিংক রোড দিয়ে গুলশান এক যেতে গুলশান লেকের পানির দুর্গন্ধে বুমি চলে আসে। অনুরোধ রইল এই ব্যাপারে প্রয়োজনীয় ব্যবস্থা নেওয়ার জন্য।",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.5757,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3745,
     "entailment_scores": {
-      "High": 0.5757,
-      "Medium": 0.2122,
-      "Low": 0.2121
+      "High": 0.3561,
+      "Medium": 0.3745,
+      "Low": 0.2693
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "গ্রামে বিদ্যুৎ থাকে না কিন্তু ঢাকার শপিং মলে রাত এগারো….বারো টা পর্যন্ত নয়....দশ টা এসি, ফ্যান লাইট জ্বলছে ।",
     "true_urgency": "Low",
-    "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "predicted_urgency": "High",
+    "confidence": 0.3979,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3979,
+      "Medium": 0.3536,
+      "Low": 0.2485
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -45,39 +45,39 @@
     "text": "শুধু ঢাকা-চট্টগ্রাম মহাসড়ক না বাংলাদেশের সব মহাসড়ক থেকে তিন চাকা গাড়ি নিষেধাজ্ঞ া দেওয়া হোক আগে থেকে নিষেধাজ্ঞা ছিল কিন্তু কেউ রক্ষা করে না এদিকে ব্যাটারি চালিত অটো রিক্সা উল্টা দিক থেকে আসতেছে দ্রুতগতিতে কিন্তু ঢাকার কেউ নেই প্রশাসন ডেকেও না দেখার ভান করে এবং মহাসড়ক থেকে তিন চাক্কার গাড়ির বিরুদ্ধে কঠোর পদক্ষেপ নেওয়ার জন্য সরকারের প্রতি আহ্বান জানাচ্ছি",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.5727,
+    "confidence": 0.3938,
     "entailment_scores": {
-      "High": 0.5727,
-      "Medium": 0.2165,
-      "Low": 0.2108
+      "High": 0.3938,
+      "Medium": 0.3772,
+      "Low": 0.229
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "বন্দর দিয়ে রেগুলার কী ঢুকছে আমাদের ধ্বংস করার জন্য!! কোথায় সরকার!! কী পরিমাণ বিষ খাওয়ানো হচ্ছে আমাদের!!",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.5679,
+    "confidence": 0.4293,
     "entailment_scores": {
-      "High": 0.5679,
-      "Medium": 0.2231,
-      "Low": 0.209
+      "High": 0.4293,
+      "Medium": 0.3844,
+      "Low": 0.1863
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "হসপিটালে আমরা সাধারণত যাই রোগ মুক্তির উসিলা খুঁজতে,কিন্তু এখানে যাওয়ার পরে হসপিটালের যেই অবস্থা তা দেখে ভালো মানুষগুলো রোগী হয়ে যায়",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.4531,
+    "confidence": 0.3639,
     "entailment_scores": {
-      "High": 0.4531,
-      "Medium": 0.3784,
-      "Low": 0.1685
+      "High": 0.3639,
+      "Medium": 0.3637,
+      "Low": 0.2723
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -87,55 +87,55 @@
     "text": "গরিব মানুষ ড্রেনের খাবার খেলে কিছু হয় না । ওই খাবার তো পরিষ্কার",
     "true_urgency": "Low",
     "predicted_urgency": "Low",
-    "confidence": 0.5758,
+    "confidence": 0.3952,
     "entailment_scores": {
-      "High": 0.2121,
-      "Medium": 0.2121,
-      "Low": 0.5758
+      "High": 0.2833,
+      "Medium": 0.3215,
+      "Low": 0.3952
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে কোনো তাৎক্ষণিক বিপদ বা গুরুতর নিরাপত্তা ঝুঁকি নেই।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "প্রত্যেকটা বাড়িতে সোলার ব্যবহারের দিকে ঝুকা উচিত। কম দামে প্রত্যেকটা মানুষ যেন সোলার ব্যবহার করতে পারে সেই দিকে সরকারের নজর দেওয়া উচিত।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.576,
+    "confidence": 0.3753,
     "entailment_scores": {
-      "High": 0.576,
-      "Medium": 0.212,
-      "Low": 0.212
+      "High": 0.3753,
+      "Medium": 0.3647,
+      "Low": 0.26
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ওয়ার সিমেট্রির সামনের রাস্তায় আজ তিন দিন থেকে পানি লিক হয়ে হাজার হাজার লিটার পানি অপচয় হচ্ছে। রাস্তায় গাড়ি চলাচলে চরম ভোগান্তি হচ্ছে। চট্টগ্রাম ওয়াসার নজরে আসতে আর কয়দিন সময় লাগবে?",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.4564,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4122,
     "entailment_scores": {
-      "High": 0.4564,
-      "Medium": 0.3055,
-      "Low": 0.2381
+      "High": 0.3568,
+      "Medium": 0.4122,
+      "Low": 0.231
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "এই বাংলাদেশে আমরা খাবো কি তাহলে সব কিছুতেই ভেজাল",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3603,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3334
+      "High": 0.3595,
+      "Medium": 0.3603,
+      "Low": 0.2802
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -143,55 +143,55 @@
     "text": "রাতে ডাঃ থাকে না ময়লা দুর্গন্ধ অসহায়দের সাথে খারাপ ব্যবহার করে",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.4205,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3332
+      "High": 0.3181,
+      "Medium": 0.4205,
+      "Low": 0.2614
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রাজবাড়ী, কুষ্টিয়া, ফরিদপুর, অঞ্চলে রেললাইন বা ষ্টেশনে যতগুলো টিউবয়েল আছে, তাতে পানি নাই",
     "true_urgency": "High",
-    "predicted_urgency": "Low",
-    "confidence": 0.5757,
+    "predicted_urgency": "High",
+    "confidence": 0.351,
     "entailment_scores": {
-      "High": 0.2122,
-      "Medium": 0.2122,
-      "Low": 0.5757
+      "High": 0.351,
+      "Medium": 0.3425,
+      "Low": 0.3065
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "মধ্য মনিপুর, মিরপুর (ষাট ফুট ইয়েলো কিচেনের পিছনে) পানির লাইনে পানি আসে না।",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.5741,
+    "predicted_urgency": "Medium",
+    "confidence": 0.372,
     "entailment_scores": {
-      "High": 0.2129,
-      "Medium": 0.213,
-      "Low": 0.5741
+      "High": 0.3485,
+      "Medium": 0.372,
+      "Low": 0.2795
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ডাক্তারদের খামখেয়ালী রোগী সামান্য দেখে ওষুধের লম্বা একটা লিস্ট তৈরি করে দেয় আবার বলে দেয় কোন দোকান থেকে নিব ওষুধের দাম লাগামহীন",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3338,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3521,
     "entailment_scores": {
-      "High": 0.3338,
-      "Medium": 0.3331,
-      "Low": 0.3331
+      "High": 0.3504,
+      "Medium": 0.3521,
+      "Low": 0.2975
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -199,27 +199,27 @@
     "text": "আগে সাধারণ মানুষের কাছে কম দামে ভালো মানের প্যানেল দিন তারপর দেখেন কি হয়।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.3335,
+    "confidence": 0.3502,
     "entailment_scores": {
-      "High": 0.3335,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3502,
+      "Medium": 0.3359,
+      "Low": 0.3139
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "আমাদের মৌলভীবাজারে আছে, এখানে রুগী গেলে ঔষধ বাহির থেকে আনা লাগে",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3913,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.334,
+      "Medium": 0.3913,
+      "Low": 0.2748
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -227,13 +227,13 @@
     "text": "আজকে ডিএনসিসি হাসপালে শিশু হত্যা হয়েছে বাতাস বন্ধ করে শিশু হত্যা করা হল এর দায় কি ব্যবস্থা নেওয়া হবে",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3357,
+    "confidence": 0.4214,
     "entailment_scores": {
-      "High": 0.3357,
-      "Medium": 0.3322,
-      "Low": 0.3321
+      "High": 0.4214,
+      "Medium": 0.3328,
+      "Low": 0.2458
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -241,13 +241,13 @@
     "text": "বোতল জাত পানি আদা লিটার পানি বিশ টাকা আর এক লিটার পানি ত্রিশ টাকা .....কি ভাবে পানির এতো দাম হয়। ও সব কোম্পানী এত টাকা কিসে খরচ হয়। পানির মিশিন গুলো একবার কিনা হয়। সাংবাদিক ভাইদের কে বলবো কোম্পা্নী গুলোতে গিয়ে সঠিক তথ্য বের করা। এদের বিরু্েদধ অভিযান চালাতো উচিত।",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.5751,
+    "confidence": 0.4696,
     "entailment_scores": {
-      "High": 0.5751,
-      "Medium": 0.2132,
-      "Low": 0.2117
+      "High": 0.4696,
+      "Medium": 0.2868,
+      "Low": 0.2435
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": false,
     "is_proxy_label": false
   },
@@ -255,27 +255,27 @@
     "text": "এই দেশে কোন খাবার আছে যা বিষ্মুক্ত না!",
     "true_urgency": "High",
     "predicted_urgency": "Low",
-    "confidence": 0.5759,
+    "confidence": 0.3775,
     "entailment_scores": {
-      "High": 0.2121,
-      "Medium": 0.212,
-      "Low": 0.5759
+      "High": 0.2738,
+      "Medium": 0.3487,
+      "Low": 0.3775
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে কোনো তাৎক্ষণিক বিপদ বা গুরুতর নিরাপত্তা ঝুঁকি নেই।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "সকল মিটার ভাড়া টাকা জনগণের কাছ থেকে নেওয়া হয় । অথচ জনগণ নগদ টাকা মিটার কিনে তাও আবার মিটার ভাড়া নিতে হয় এটা কোন আজব দেশ।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "confidence": 0.387,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3217,
+      "Medium": 0.387,
+      "Low": 0.2912
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -283,27 +283,27 @@
     "text": "চট্টগ্রামের সন্দ্বীপে লোডশেডিং তীব্র আকার ধারণ করেছে।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.3944,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3432,
+      "Medium": 0.3944,
+      "Low": 0.2623
     },
-    "selected_hypothesis": "এই অভিযোগটি একটি গুরুতর সমস্যা বর্ণনা করে যা দ্রুত সমাধান করা দরকার।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "হোটেলে তো ভাত ও খায় না,মুরগীর মাংস দূরের কথাআব্বু কখনো কখনো মুরগি আনতো একডানা কালো হয়ে থাকে।তখন ওটা দেখে মুরগির মাংস আমি খায় না।আব্বুকে বলি ওনি যেন দেখে মুরগি আনে,এখন থেকে আব্বু নিজে হাতে নিয়ে দেখে শুনে মুরগি আনে",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.3462,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4013,
     "entailment_scores": {
-      "High": 0.327,
-      "Medium": 0.3268,
-      "Low": 0.3462
+      "High": 0.3588,
+      "Medium": 0.4013,
+      "Low": 0.24
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এই অভিযোগটি এলাকায় পানি না থাকা, রাস্তার গর্ত, বা হাসপাতালের সেবায় বিঘ্ন ঘটার গুরুতর সমস্যা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -311,13 +311,13 @@
     "text": "আমাদের দেশে অটো রিক্সার রোড পারমিট চালু করেন আর প্রাইভেটকার রোড পারমিট বন্ধ করুন",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3333,
+    "confidence": 0.3727,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3727,
+      "Medium": 0.3425,
+      "Low": 0.2848
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -325,27 +325,27 @@
     "text": "আমার ছোট্ট একটা রুমের জন্য আমি নিজেই পঞ্চাশ ওয়াটের একটা প্যাকেজ তৈরি করেছি তাতে আমি অনেক ভালো শুকনা পাইতেছি",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "confidence": 0.3698,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.323,
+      "Medium": 0.3698,
+      "Low": 0.3072
     },
-    "selected_hypothesis": "এই অভিযোগটি একটি গুরুতর সমস্যা বর্ণনা করে যা দ্রুত সমাধান করা দরকার।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "সিটি কর্পোরেশন কতৃক ময়লা আবর্জনা ঠিকমতো অপসারণ না করার কারনে অনেকেই খাল নালায় ময়লা ফেলে। বাসাবাড়ি, দোকানপাট থেকে দৈনিক তিনবার ময়লা আবর্জনা পরিষ্কার করতে হবে।",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.3438,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3749,
     "entailment_scores": {
-      "High": 0.3438,
-      "Medium": 0.3281,
-      "Low": 0.3281
+      "High": 0.3652,
+      "Medium": 0.3749,
+      "Low": 0.2599
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -353,11 +353,11 @@
     "text": "গত মাসে ঢাকা মেডিকেলে আমার চাচাকে ভর্তি করেছিলাম আইসিওতে ভর্তি করতে বলেছিলেন ওখানকার কর্মকর্তারা বলল আইসিইউ খালি বিশ হাজার টাকা দিলে আই সি ইউ তে বেড পাওয়া যাবে বিশ হাজার টাকা না দিতে পারায় আই সি ইউ বেড দেননি এবং সে গত মাসে মারা গেছে",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3335,
+    "confidence": 0.3696,
     "entailment_scores": {
-      "High": 0.3335,
-      "Medium": 0.3333,
-      "Low": 0.3332
+      "High": 0.3696,
+      "Medium": 0.3598,
+      "Low": 0.2706
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -367,55 +367,55 @@
     "text": "দশ বছরে একবার পরিস্কার করে না। তাহলে ভরবে নাতে কি হবে। পানিতেও শেওলা থাকে যা ধীরে ধীরে কাদায় রুপান্তর হয়। আর ড্রেইন তো এটা। এটা বাংলাদেশ জাপান না।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.5644,
+    "confidence": 0.429,
     "entailment_scores": {
-      "High": 0.5644,
-      "Medium": 0.218,
-      "Low": 0.2176
+      "High": 0.429,
+      "Medium": 0.3033,
+      "Low": 0.2676
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "কদমতলী থেকে বাবুবাজার ব্রিজ মানুষের প্রচুর পরিমাণ আসা-যাওয়া কষ্ট হয় এবং কি রোগী নিয়ে যাওয়া যায় না এত পরিমান জ্যাম জোট থাকে এমনকি রোগী মারা যায় আমার একটা অনুরোধ প্রশাসনের কাছে তারা যেন এগুলো ভালো করে দেখে",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.4223,
+    "confidence": 0.3939,
     "entailment_scores": {
-      "High": 0.4223,
-      "Medium": 0.4223,
-      "Low": 0.1554
+      "High": 0.3939,
+      "Medium": 0.378,
+      "Low": 0.2282
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "চট্টগ্রামের কাতালগঞ্জ এলাকায় একটা নতুন বড় দোকান Near Buy Family Shop থেকে একটা প্রিঙ্গেলস চিপস কিনেছিলাম। লেভেলে আমেরিকান পণ্য লিখা ছিল। খুলে কয়েকটা খেয়েছিল। বাজে একটা তেলের গন্ধ। রমজান এসে যাওয়াতে আর খাইনি। আজকে আবার যখন খেতে গেছি, খুব কটকটে একটা পেট্রোলের গন্ধ।",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.3346,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3418,
     "entailment_scores": {
-      "High": 0.3328,
-      "Medium": 0.3326,
-      "Low": 0.3346
+      "High": 0.3212,
+      "Medium": 0.3418,
+      "Low": 0.3369
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রোডে মানুষকে পঙ্গু করার কল হলো এসব অটো, বড় গাড়ি থামবে কিন্তুু এরা পুরা বিমান গতিতে ছুটবে।",
     "true_urgency": "High",
-    "predicted_urgency": "Medium",
-    "confidence": 0.336,
+    "predicted_urgency": "High",
+    "confidence": 0.3974,
     "entailment_scores": {
-      "High": 0.332,
-      "Medium": 0.336,
-      "Low": 0.3319
+      "High": 0.3974,
+      "Medium": 0.3667,
+      "Low": 0.2359
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -423,27 +423,27 @@
     "text": "জ্যাম লাগার মুল কারণ হচ্ছে দোকানের সামনে বড়ো বড়ো ট্রাক দাড়িয়ে থাকে রাস্তার উপরে লোডিং আনলৌডিং।",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.416,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3168,
+      "Medium": 0.416,
+      "Low": 0.2672
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "হাইওয়ে মেইন রোড গোলাতে অটো সিএনজি চলা বন্ধ করে দেওয়া হোক ভিতরের গলির রাস্তাগুলোতে চলুক তাতে মানুষ কর্ম করে খেতে পারবে",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.416,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.28,
+      "Medium": 0.416,
+      "Low": 0.304
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -451,11 +451,11 @@
     "text": "নিয়মিত বাসাবাড়ির ময়লা নেয়ার ব্যাবস্থা করেন,ক্লিনার একদিন যায় তিন দিন যায় না!!",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3335,
+    "confidence": 0.4476,
     "entailment_scores": {
-      "High": 0.3335,
-      "Medium": 0.3332,
-      "Low": 0.3332
+      "High": 0.4476,
+      "Medium": 0.3037,
+      "Low": 0.2487
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -465,13 +465,13 @@
     "text": "এরকম ভেজাল শস আমাদের কেরানীগঞ্জ অনেকগুলা কারখানা আছে এখানে আপনারা একটু দেখবেন",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "confidence": 0.3763,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3275,
+      "Medium": 0.3763,
+      "Low": 0.2962
     },
-    "selected_hypothesis": "এই অভিযোগটি একটি গুরুতর সমস্যা বর্ণনা করে যা দ্রুত সমাধান করা দরকার।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -479,11 +479,11 @@
     "text": "কারেন্ট নাই, এদিকে ছয় মাসের প্রেগন্যান্ট, গরমে ঘুমোতে পারছিনা,, আল্লাহ কি শাস্তি",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3357,
+    "confidence": 0.4332,
     "entailment_scores": {
-      "High": 0.3357,
-      "Medium": 0.3322,
-      "Low": 0.3322
+      "High": 0.4332,
+      "Medium": 0.3459,
+      "Low": 0.2209
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -493,55 +493,55 @@
     "text": "এই অমানুষগুলোকে এক মাস ধরে ওদের বানানো খাবার ওদের খাওয়ানো হোক পরিবার সহ।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3346,
+    "confidence": 0.4,
     "entailment_scores": {
-      "High": 0.3329,
-      "Medium": 0.3346,
-      "Low": 0.3326
+      "High": 0.297,
+      "Medium": 0.4,
+      "Low": 0.303
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রাবিন্দ্র সরবরে ব্রাহ্মণ্যবাড়িয়া ফুচকা বিলাশ ওনার বাসায় গেছিলাম তেলাপোকার গুডাউন, মসলা, আলু, মটর বুট, সব কিছু তে তেলাপোকা",
     "true_urgency": "Low",
-    "predicted_urgency": "Low",
-    "confidence": 0.336,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3809,
     "entailment_scores": {
-      "High": 0.332,
-      "Medium": 0.332,
-      "Low": 0.336
+      "High": 0.3044,
+      "Medium": 0.3809,
+      "Low": 0.3147
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "এটা রাস্তা ? মনেই হচ্ছে না। মনে হচ্ছে গ্রামের মেঠ পথ ।সড়ক ও জনপদ বিভাগ কেন রাস্তাগুলোকে রাস্তা হিসেবে তৈরি করে দেন না। এটা আমাদের বাংলাদেশের কমন চিত্র।",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3513,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3954,
     "entailment_scores": {
-      "High": 0.3513,
-      "Medium": 0.335,
-      "Low": 0.3138
+      "High": 0.313,
+      "Medium": 0.3954,
+      "Low": 0.2916
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "আমরা তো ময়লা পানিটাও পাই না ,আজ থেকে বিয়াল্লিশ দিন ধরে ꫰মোহাম্মদপুর সেকের টেক-- দশ এ",
     "true_urgency": "High",
-    "predicted_urgency": "Low",
-    "confidence": 0.3333,
+    "predicted_urgency": "High",
+    "confidence": 0.3703,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3703,
+      "Medium": 0.3649,
+      "Low": 0.2648
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -549,13 +549,13 @@
     "text": "অস্থায়ীভাবে ময়লা ফেলার স্থান তৈরি করেছে, যেখানে ম্যানুয়াল ময়লা ফেলার গাড়িগুলো বাসাবাড়ির বর্জ্য ফেলে",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.3998,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3998,
+      "Medium": 0.3502,
+      "Low": 0.2499
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -563,13 +563,13 @@
     "text": "আঠারো ঘন্টা ধরে ভোলায় বিদ্যুৎ নাই, তোদের উপর আল্লাহর গজব পড়ুক",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3337,
+    "confidence": 0.4105,
     "entailment_scores": {
-      "High": 0.3337,
-      "Medium": 0.3332,
-      "Low": 0.3331
+      "High": 0.4105,
+      "Medium": 0.3456,
+      "Low": 0.244
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -577,55 +577,55 @@
     "text": "ষাট ফিট রাস্তায় কয়েক স্থানে এক পাশের রাস্তার প্রায় পুরোটা জুড়ে ময়লার ভাগাড় করা হয়েছে, যা যান চলাচলের জন্য অসুবিধাজনক, দৃষ্টিকটু, পরিবেশের জন্য বিপর্যয়কর",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.5733,
+    "confidence": 0.4508,
     "entailment_scores": {
-      "High": 0.2149,
-      "Medium": 0.5733,
-      "Low": 0.2118
+      "High": 0.3073,
+      "Medium": 0.4508,
+      "Low": 0.2419
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "আমার আম্মাকে ও নিয়ে গিয়েছিলাম।তিনি হার্ডের রোগি ছিলেন। তাদের খামখেয়ালিতে প্রায় এক ঘন্টা ছিলেন বিনা চিকিৎসায়। এরপর তিনি মারা গেলেন।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.3842,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3721,
+      "Medium": 0.3842,
+      "Low": 0.2437
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "হামে মৃত্যুর প্রকৃত সংখ্যা সরকারি হিসেবের চেয়ে তিন গুন বেশি হবে। আর কীটের সংকটের জন্য তো পঁচাত্তর% রোগীর পরীক্ষা ই হচ্ছে না।",
     "true_urgency": "Medium",
-    "predicted_urgency": "Medium",
-    "confidence": 0.5287,
+    "predicted_urgency": "High",
+    "confidence": 0.396,
     "entailment_scores": {
-      "High": 0.2358,
-      "Medium": 0.5287,
-      "Low": 0.2355
+      "High": 0.396,
+      "Medium": 0.3739,
+      "Low": 0.2301
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "সরকারি বিদ্যুৎ অফিসার রা বড় মাপের অপরাধী সকল টাকার ভাগাভাগি হয়।",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3333,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3791,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3657,
+      "Medium": 0.3791,
+      "Low": 0.2552
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -633,13 +633,13 @@
     "text": "বাংলাদেশের প্রত্যেকটা হসপিটালে করে ভুয়া ডাক্তার আছে এবং মেসেজ বিহীন ডাক্তার আছে এবং যাদের পরিচালনা ঠিক নেই এসব অ্যাভেলেবেল আছে নেই শুধু দেখার কারণ এটা বাংলাদেশ সবই সম্ভব",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.3338,
+    "confidence": 0.3882,
     "entailment_scores": {
-      "High": 0.3331,
-      "Medium": 0.3338,
-      "Low": 0.3331
+      "High": 0.3465,
+      "Medium": 0.3882,
+      "Low": 0.2653
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -647,27 +647,27 @@
     "text": "আরে ভাই এই ভাবে অনেক রেস্টুরেন্টে কুকুরের মাংস দিয়ে বিরিয়ানির রান্না করে খাওয়াচ্ছে কিন্তু সঠিক সময় ওই খানে অভিযান না চালানোর কারণে তা সঠিক বিচার করতে পারচ্ছেন না,,,অনেক সচেতন হয়ে একদি অভিযান চালানো উচিৎ",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.5756,
+    "confidence": 0.4105,
     "entailment_scores": {
-      "High": 0.5756,
-      "Medium": 0.2126,
-      "Low": 0.2119
+      "High": 0.4105,
+      "Medium": 0.3724,
+      "Low": 0.2171
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "পল্লী বিদ্যুৎ লো কোয়ালিটি জিনিস ব্যবহার না করার জন্য তারা এই আন্দোলন করতেসে, চাকরী থেকে ছাঁটাই করলে কোনো লাভ নাই। সাধারণ পাবলিক এর প্রবলেম হবে যদি এইসব টিক নাহ করে",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.4776,
+    "confidence": 0.4462,
     "entailment_scores": {
-      "High": 0.4776,
-      "Medium": 0.3466,
-      "Low": 0.1758
+      "High": 0.4462,
+      "Medium": 0.3223,
+      "Low": 0.2315
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -675,27 +675,27 @@
     "text": "আইনের সুশাসনের অভাব তাই আমরা পচা পানি খাই।",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.4226,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3334,
-      "Low": 0.3332
+      "High": 0.2982,
+      "Medium": 0.4226,
+      "Low": 0.2792
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "আমি ধানমন্ডি থাকি , পানি এতোটা ভালো না",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3333,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3993,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3463,
+      "Medium": 0.3993,
+      "Low": 0.2544
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -703,11 +703,11 @@
     "text": "মিটার কোথায়, পানির রিডিং কি মিলালে হয়ে যায়",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.334,
+    "confidence": 0.3774,
     "entailment_scores": {
-      "High": 0.334,
-      "Medium": 0.333,
-      "Low": 0.333
+      "High": 0.3774,
+      "Medium": 0.3169,
+      "Low": 0.3057
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -716,14 +716,14 @@
   {
     "text": "খাল গুলোতে এই ভাবে ময়লা পরিষ্কারের জন্য প্রতি খালের জন্য নির্দিষ্ট কিছু পরিচ্ছন্নতা কর্মী নিয়োগ দেওয়া উচিত তাহলে আর ময়লা জমে থাকবে না।",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.4158,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3766,
     "entailment_scores": {
-      "High": 0.4158,
-      "Medium": 0.2921,
-      "Low": 0.2921
+      "High": 0.3238,
+      "Medium": 0.3766,
+      "Low": 0.2996
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -731,83 +731,83 @@
     "text": "মাইজদীর মানুষ যেমন ময়লার র্দূগন্ধে ভোগে তেমনি ভাংঙ্গা রাস্তা দিয়ে যাতায়াতের অসুবিধার মুখোমুখি হয়ে থাকেন।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.5758,
+    "confidence": 0.4221,
     "entailment_scores": {
-      "High": 0.2121,
-      "Medium": 0.5758,
-      "Low": 0.2121
+      "High": 0.3139,
+      "Medium": 0.4221,
+      "Low": 0.2639
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "পরিবেশ খুব জঘন্য লেভেলের খারাপ, কুকুরের আড্ডা খানা , আমার বিশ্বাস কোন সুস্থ মানুষ গেলে ডাইরিয়া এবং পাতলা পায়খানা নিশ্চিত।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.575,
+    "confidence": 0.4258,
     "entailment_scores": {
-      "High": 0.2125,
-      "Medium": 0.575,
-      "Low": 0.2124
+      "High": 0.2986,
+      "Medium": 0.4258,
+      "Low": 0.2756
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "বি এস টি আই ও তো ভেজাল! যে পন্য ভেজাল উপাধি দেয় কয়েকদিন পরে ওই পন্য আবার শুদ্ধ কিভাবে হয়ে যায় কেউ জানতে পারেনা!",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.3631,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3625,
+      "Medium": 0.3631,
+      "Low": 0.2744
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "এতো কিছু করে দুই দিন পরে শুনমু ভারতের কাছে বিদ্যুৎ বিক্রি করা হয়েছে। এটাই আমাদের দেশের ভবিষ্যৎ পরিকল্পনা যেমনটা আগে ভারতে গাড়ির তেল পাচার দেখেছিলাম।",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3993,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.2933,
+      "Medium": 0.3993,
+      "Low": 0.3074
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "একটা রোগী সর্বোচ্চ হলে দুই মিনিট এর বেশি দেখেই না। যত তাড়াতাড়ি সম্ভব শেষ করা যায় তত ভালো।আর ডাক্তার আসার সময় তো এটা আর কি বলবো, সকাল দশটায় আসে বারোটায় শেষ, বেশি হলে এক টা",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.5005,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3596,
     "entailment_scores": {
-      "High": 0.5005,
-      "Medium": 0.2497,
-      "Low": 0.2498
+      "High": 0.3201,
+      "Medium": 0.3596,
+      "Low": 0.3203
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রাজশাহীর পানির অবস্তা এতোটাই খারাপ যে, যার জন্য আমার দুই বন্ধু জন্ডিস হয়ে গিয়েছিল, আর আমাদেরতো চুল পড়েই যাচ্ছে",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.3335,
+    "confidence": 0.4077,
     "entailment_scores": {
-      "High": 0.3332,
-      "Medium": 0.3335,
-      "Low": 0.3332
+      "High": 0.3351,
+      "Medium": 0.4077,
+      "Low": 0.2571
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -815,69 +815,69 @@
     "text": "বাদুড়তলা, কাতাল গঞ্জ, দুইনাম্বার গেট সহ শহরে বিভিন্ন গুরুত্বপূর্ণ সড়কের অর্ধেক দখল করে সিটিকরপোরেশনের লোকেরা ডাস্টবিন বসাই। গাড়ি চলাচল এবং হাটা চলাই অসুবিধা হয়। দুর্গন্ধে হাটা যায় না। ময়লা ছিটিয়ে রাখে চারপাশে।",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.5138,
+    "confidence": 0.4178,
     "entailment_scores": {
-      "High": 0.2969,
-      "Medium": 0.5138,
-      "Low": 0.1893
+      "High": 0.3701,
+      "Medium": 0.4178,
+      "Low": 0.2121
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ভোক্তা অধিকার আইন কখন চালু হয়েছে তা আমি জানিনা কিন্তু আপনি যখন ছোট ছিলেন তখন কিন্তু রাস্তার খাবার একবার না একবার খেয়েছেন। রাস্তার খাওয়ার খাওয়া মানে মরে যাওয়া তা নয় রাস্তার খাবার খাওয়া মানে হচ্ছে মনকে একটু সান্তনা দেওয়া",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.5198,
+    "confidence": 0.3854,
     "entailment_scores": {
-      "High": 0.5198,
-      "Medium": 0.2401,
-      "Low": 0.2401
+      "High": 0.3854,
+      "Medium": 0.3844,
+      "Low": 0.2302
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রিক্সা গুলা করোনা চেয়েও ভয়ংকর এরা রাস্তা অনেক জ্যাম লাগায়",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3335,
+    "confidence": 0.4294,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3335,
-      "Low": 0.3332
+      "High": 0.3127,
+      "Medium": 0.4294,
+      "Low": 0.2578
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "হাসপাতালের যেই নোংরা পরিবেশ যেই রুমে ডেলিভারি করাচ্ছে সেখানে যে কেউ ডুকে কোনো প্রাইভেসি নেই রুগিদের",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.5758,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3457,
     "entailment_scores": {
-      "High": 0.212,
-      "Medium": 0.2122,
-      "Low": 0.5758
+      "High": 0.3191,
+      "Medium": 0.3457,
+      "Low": 0.3351
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "গাজীপুর ধরেই ময়লার ভাগাড়",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3554,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3412,
+      "Medium": 0.3554,
+      "Low": 0.3033
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -885,13 +885,13 @@
     "text": "ডিজিটাল বাংলাদেশ এর উন্নতি, সন্ধার পরে মোমবাতি। যেখানে মানুষের জন্য নিরাপদ পানির সুব্যবস্থা নেই। সেখানে সাধারণ মানুষের মৌলিক অধিকার নিশ্চিত করার কথা ভাবা যায় না।",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.4524,
+    "confidence": 0.4037,
     "entailment_scores": {
-      "High": 0.3811,
-      "Medium": 0.4524,
-      "Low": 0.1665
+      "High": 0.4026,
+      "Medium": 0.4037,
+      "Low": 0.1937
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -899,27 +899,27 @@
     "text": "এই ওরস বিরানি নামে যত গুলো দোকান আছে সবগুলো বন্ধ করে দেওয়া হোক।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.5758,
+    "confidence": 0.4203,
     "entailment_scores": {
-      "High": 0.5758,
-      "Medium": 0.2121,
-      "Low": 0.2121
+      "High": 0.4203,
+      "Medium": 0.3575,
+      "Low": 0.2221
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "যেকোন গাড়িকে কাজ করার মধ্য দিয়ে ফিট করা যায়। এদেশে লক্করজক্কর গাড়ির সংখ্যাই বেশি এগুলা উঠে গেলে যাত্রীরা হেটে হেটে বাড়ি যাওয়া লাগবে",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "confidence": 0.3832,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3555,
+      "Medium": 0.3832,
+      "Low": 0.2613
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -927,41 +927,41 @@
     "text": "ময়লা ও দুর্গন্ধযুক্ত পানি ব্যবহার করে তারা নানা রোগে আক্রান্ত হচ্ছে",
     "true_urgency": "High",
     "predicted_urgency": "Medium",
-    "confidence": 0.3335,
+    "confidence": 0.4104,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3335,
-      "Low": 0.3332
+      "High": 0.317,
+      "Medium": 0.4104,
+      "Low": 0.2726
     },
-    "selected_hypothesis": "এই অভিযোগটি একটি গুরুতর সমস্যা বর্ণনা করে যা দ্রুত সমাধান করা দরকার।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "সব খাবার যদি এই রকম ভেজাল হয়।।তা হলে না খেয়ে থাকতে হবে।",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3911,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3327,
+      "Medium": 0.3911,
+      "Low": 0.2763
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ভোক্তা অধিকারের কাছে বিনীত অনুরোধ পুরান ঢাকার পুরি পরোটা বা নাস্তার হোটেল গুলোতে অভিযান চালাবেন এগুলোতে অহরহ তেলাপোকা হেঁটে বেড়ায় আমিও কয়েক বার তেলাপোকা পেয়েছিএছাড়াও নোংরা পরিবেশ তো আছেই",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.4224,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4554,
     "entailment_scores": {
-      "High": 0.4224,
-      "Medium": 0.4217,
-      "Low": 0.1558
+      "High": 0.3072,
+      "Medium": 0.4554,
+      "Low": 0.2374
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -969,11 +969,11 @@
     "text": "এখন পর্যন্ত আঠারো নং ওয়ার্ড শহীদনগরের ময়লার নেয়া হলো না। সকালে কুকর আবার সব নষ্ট করলো। এখন কি সিটি কর্পোরেশনের সমানে ময়লার ফেলে আসবো??",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.4049,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.4049,
+      "Medium": 0.3208,
+      "Low": 0.2743
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -983,13 +983,13 @@
     "text": "স্যার গরীবের মিষ্টি হইছে আখের গুড় ।সল্প আয়ের মানুষ গুড় দিয়ে বিভিন্ন প্রকারের খাবার তৈরী করে বাচ্চাদের পরিবেশন করে ।সবচেয়ে বেশী ভেজাল হয় গুড়ে ।সাধারন মানুষ যেন ভেজাল মুক্ত গুড় পায়",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3344,
+    "confidence": 0.3906,
     "entailment_scores": {
-      "High": 0.3328,
-      "Medium": 0.3344,
-      "Low": 0.3328
+      "High": 0.3036,
+      "Medium": 0.3906,
+      "Low": 0.3058
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -997,41 +997,41 @@
     "text": "আর আমরা মনে করি আজ টাকা নেই দেখে আমরা চাইলেই ফল খেতে পারছি না অথচ প্রতিটি ফলমূল যদি একশো দুইশত টাকা করে কেজি হতো কত মজাদার বিকালের নাস্তা হতো চা সিঙ্গারা সমুচা খেয়ে খেয়ে ঘরে ঘরে আজ প্রত্যেকটা পরিবারের সবাই অসুস্থ",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.4846,
+    "confidence": 0.4295,
     "entailment_scores": {
-      "High": 0.2578,
-      "Medium": 0.4846,
-      "Low": 0.2576
+      "High": 0.3425,
+      "Medium": 0.4295,
+      "Low": 0.2281
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "এই মেডিকেলের, ইমারজেন্সি রুমের যে সিন্ডিকেট তা বলে শেষ করা যাবে না। এখানে সব সময় আনসার ও পুলিশ থাকে।কিন্তু ইমারজেন্সি রুমের সামনে যে সিন্ডিকেট করে ওষুধের, তারা অযথা ওষুধ কিনায়, আর সে ওষুধ টিকমত ব্যবহার না করে তা তারা বিক্রি করে দেয়। আর ওষুধ কিনায় পাঁচ-দশ হাজার টাকা, সেটা ইমারজেন্সি তে কোন রকম ব্যবহার করে না। আর সব কিছুতে টাকা। লিপ্টে রোগী নিয়ে গেলেও টাকা দিতে হয়। বেড খালি থাকার পর ও তাদের কাছ থেকে টাকা দিয়ে বেড নিতে হয়। প্রত্যেকটা মানুষ টাকা চারা কিছুই বুঝে না। আর যে কথা টা বার বার বলতেছি সেটা হলো ইমারজেন্সি রুমের সিন্ডিকেট সেটা একটা টাকার ব্যাংক",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.3573,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3974,
     "entailment_scores": {
-      "High": 0.3573,
-      "Medium": 0.3214,
-      "Low": 0.3213
+      "High": 0.3838,
+      "Medium": 0.3974,
+      "Low": 0.2189
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এই অভিযোগটি এলাকায় পানি না থাকা, রাস্তার গর্ত, বা হাসপাতালের সেবায় বিঘ্ন ঘটার গুরুতর সমস্যা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ওয়াসা ভাসাইয়া দিসে দুর্নীতি তে",
     "true_urgency": "Medium",
-    "predicted_urgency": "High",
-    "confidence": 0.3368,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4304,
     "entailment_scores": {
-      "High": 0.3368,
-      "Medium": 0.3316,
-      "Low": 0.3316
+      "High": 0.3099,
+      "Medium": 0.4304,
+      "Low": 0.2597
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1039,83 +1039,83 @@
     "text": "রমজানের প্রথম দশদিন খেজুর, লেবু, তরমুজ ব্যবসায়ীদের, দ্বিতীয় দশদিন পোষাক ব্যবসায়ীদের, আর শেষ দশদিন পরিবহন ব্যবসায়ীদের।",
     "true_urgency": "Low",
     "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "confidence": 0.373,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3692,
+      "Medium": 0.373,
+      "Low": 0.2577
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "যে সব কোম্পানির খাবারে ভেজাল পাওয়া গেছে, তাদের নাম প্রকাশ এবং খাদ্য দ্রব্যের তালিকা প্রকাশ করা হোক।",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.3335,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3569,
     "entailment_scores": {
-      "High": 0.3335,
-      "Medium": 0.3332,
-      "Low": 0.3332
+      "High": 0.3491,
+      "Medium": 0.3569,
+      "Low": 0.2941
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "রূপগঞ্জ যানজটের জন্য লোকাল গাড়ি দায়ী। এগুলোর মধ্যে অন্যতম মেঘলা পরিবহন, মুক্তিযোদ্ধা পরিবহন, গাউছিয়া টু যাত্রাবাড়ি অন্যতম। এরা যন্ত্র তন্ত্র থামিযে যাত্রী উঠানামা করায়। বিশেষ করে বরপা লেগুনা স্ট্যান্ড একটা গুরুত্বপূর্ণ যানজটের কারণ।",
     "true_urgency": "High",
-    "predicted_urgency": "Medium",
-    "confidence": 0.551,
-    "entailment_scores": {
-      "High": 0.2439,
-      "Medium": 0.551,
-      "Low": 0.2051
-    },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
-    "is_proxy_label": false
-  },
-  {
-    "text": "নওগাঁ জেলা গ্রাম পর্যায়ে চব্বিশঘন্টার মধ্যে বিদ্যুৎ পাওয়া যায় সর্ব্বোচ ষাটমিনিট।",
-    "true_urgency": "High",
-    "predicted_urgency": "Low",
-    "confidence": 0.3334,
-    "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3334
-    },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
-    "needs_human_review": true,
-    "is_proxy_label": false
-  },
-  {
-    "text": "আমার জায়গায় খুঁটি গাছে পল্লী বিদ্যুৎ আমি অনুমতি দেই নাই আমি দেশের বাহিরে থাকি এখন আমার বাড়ি করা সমস্যা হইছে তাহলে খরচ আমি বহন করবো কেন",
-    "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3447,
+    "confidence": 0.407,
     "entailment_scores": {
-      "High": 0.3447,
-      "Medium": 0.3277,
-      "Low": 0.3275
+      "High": 0.407,
+      "Medium": 0.3562,
+      "Low": 0.2369
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
+    "text": "নওগাঁ জেলা গ্রাম পর্যায়ে চব্বিশঘন্টার মধ্যে বিদ্যুৎ পাওয়া যায় সর্ব্বোচ ষাটমিনিট।",
+    "true_urgency": "High",
+    "predicted_urgency": "High",
+    "confidence": 0.3454,
+    "entailment_scores": {
+      "High": 0.3454,
+      "Medium": 0.3441,
+      "Low": 0.3104
+    },
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "needs_human_review": true,
+    "is_proxy_label": false
+  },
+  {
+    "text": "আমার জায়গায় খুঁটি গাছে পল্লী বিদ্যুৎ আমি অনুমতি দেই নাই আমি দেশের বাহিরে থাকি এখন আমার বাড়ি করা সমস্যা হইছে তাহলে খরচ আমি বহন করবো কেন",
+    "true_urgency": "Medium",
+    "predicted_urgency": "Medium",
+    "confidence": 0.4044,
+    "entailment_scores": {
+      "High": 0.3535,
+      "Medium": 0.4044,
+      "Low": 0.2421
+    },
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "needs_human_review": true,
+    "is_proxy_label": false
+  },
+  {
     "text": "রাস্তার অবস্থা খারাপ। খালি রঙ করলেই চিটাগং বদলাই যাবে এসব ধারণা থেকে বেরিয়ে আসুন। এখনও বর্জ্য ব্যবস্থাপনাই করতে পারলেন না।",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.5505,
+    "predicted_urgency": "Medium",
+    "confidence": 0.481,
     "entailment_scores": {
-      "High": 0.5505,
-      "Medium": 0.2413,
-      "Low": 0.2082
+      "High": 0.2775,
+      "Medium": 0.481,
+      "Low": 0.2415
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": false,
     "is_proxy_label": false
   },
@@ -1123,27 +1123,27 @@
     "text": "ভাই আমার সাথে একজন দাঁতের ডাক্তার পনেরোহাজার কন্টাক করে আমার তিনটি দাঁতের কেপ বসানোর জন্য চার হাজার টাকা এডভান্সড নিয়েছেন এখন বলতেচে একুশহাজার টাকা আর না হয় চিকিৎসা করবে না",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.3823,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3823,
+      "Medium": 0.3542,
+      "Low": 0.2635
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ঐখানকার আয়াগুলা ভাই এত বিশ্রী ভাষায় কথা বলে মনে হয় এক একটা হাসপাতালের মালিকপক্ষ.....তুইতোকারি করে কথা বলে!গালিগালাজতো আছেই!",
     "true_urgency": "Low",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4072,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3058,
+      "Medium": 0.4072,
+      "Low": 0.287
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1151,69 +1151,69 @@
     "text": "উনিশ নং ওয়ার্ডে কাউন্সিলরের বাসার সন্নিকটে বলাশপুরে ল্যাংড়ার মোড় থেকে পাঁচতলা মোড় পর্যন্ত ড্রেনের কাজ করার পর এখন রাস্তার কাজ কবে নাগাদ শুরু হতে পারে,জানতে চাই!",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.565,
+    "confidence": 0.4132,
     "entailment_scores": {
-      "High": 0.565,
-      "Medium": 0.2175,
-      "Low": 0.2175
+      "High": 0.4132,
+      "Medium": 0.3391,
+      "Low": 0.2477
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "এসব না দেখাইয়া, পরিমান মতো ওয়ার্ডে ওয়ার্ডে গাড়ি ব্যবস্থা করেন। ওয়ার্ডে ওয়ার্ডে ঠিক মতো গাড়ী দেন না। ময়লা স্তুপ হয়ে থাকে।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.3653,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3653,
+      "Medium": 0.3455,
+      "Low": 0.2892
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "লোডশেডিং রাখেন এক ঘন্টা করেন রাখেন দশ মিনিট",
     "true_urgency": "Low",
-    "predicted_urgency": "Low",
-    "confidence": 0.3333,
+    "predicted_urgency": "High",
+    "confidence": 0.3469,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3469,
+      "Medium": 0.3361,
+      "Low": 0.3169
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "মেয়র মহাদয় দৃষ্টি আকর্ষণ করছি,পার্কেড় মোড় একটা গ্বরুত্ব পুর্ন এলাকা কিন্তু উত্তরে কোন ড্রেন না থাকায় সামান্য বৃষ্টিতে পুরা পাশটা নর্দমায় পরিনত হয়। যা সাধারণ মানুষের ও র্ভাসিটি পড়ুয়া ছাত্র ছাত্রীদের, বাস যাত্রীদের চরম ভোগান্তি পোয়াতে হয়",
     "true_urgency": "Low",
-    "predicted_urgency": "Medium",
-    "confidence": 0.5754,
+    "predicted_urgency": "High",
+    "confidence": 0.4439,
     "entailment_scores": {
-      "High": 0.2128,
-      "Medium": 0.5754,
-      "Low": 0.2118
+      "High": 0.4439,
+      "Medium": 0.3636,
+      "Low": 0.1926
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই অভিযোগটি অত্যন্ত জরুরি স্বাস্থ্য ঝুঁকি, মারাত্মক দুর্ঘটনা, অথবা পানি ও বিদ্যুতের বড় বিপর্যয় বর্ণনা করে।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "চিকিৎসা শুধু পটুয়াখালী সরকারি মেডিকেলে হয় না বাংলাদেশের মেক্সিমাম সরকারি মেডিকেল এমন চিকিৎসা করানো হয় সরকারি মেডিকেল ডাক্তাররা কোন গুরুত্ব দেয় না রোগীদের উপরে বরিশাল শেরে বাংলা মেডিকেল একবার আন্দোলন হয়েছে তারপরও তারা এমন কাজ চালিয়ে যেতে আছে আমি নিজে প্রমাণস্বরূপ",
     "true_urgency": "High",
-    "predicted_urgency": "Low",
-    "confidence": 0.3625,
+    "predicted_urgency": "High",
+    "confidence": 0.3753,
     "entailment_scores": {
-      "High": 0.3227,
-      "Medium": 0.3148,
-      "Low": 0.3625
+      "High": 0.3753,
+      "Medium": 0.3675,
+      "Low": 0.2571
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1221,27 +1221,27 @@
     "text": "একদম সঠিক ওসমানী মেডিকেলের চিকিৎসা ব্যবস্থা একদমই বাজে প্রশাসনের দৃষ্টি আকর্ষণ করছি ওসমানী মেডিকেলের নার্স ডাক্তার নিজেদেরকে প্রেসিডেন্ট ভাবে কোন রোগীর সাথে খারাপ ব্যবহার করে এবং রোগীকে সুচিকিৎসা দেয় না",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.4444,
+    "confidence": 0.4418,
     "entailment_scores": {
-      "High": 0.4444,
-      "Medium": 0.2744,
-      "Low": 0.2812
+      "High": 0.4418,
+      "Medium": 0.2933,
+      "Low": 0.2649
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "শ্যামলী এলাকার একজন বাসিন্দা জানান প্রায় তিনমাস যাবত তার বাসায় পানির সরবরাহ নিয়মিত",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.3333,
+    "predicted_urgency": "High",
+    "confidence": 0.34,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.34,
+      "Medium": 0.3376,
+      "Low": 0.3224
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1249,13 +1249,13 @@
     "text": "বর্তমান যা পরিস্থিতি প্রত্যেকটি খাদ্যদ্রব্যই ভেজাল, সরকারের উচিত প্রত্যেকটি খাদ্যদ্রব্য ল্যাবরেটরি করে কারখানা মালিকদের উপর আইনত কড়া পদক্ষেপ গ্রহণ করা দরকার, আইনত এমন করা ব্যবস্থা নিতে হবে যাতে আর কোন কোম্পানির মালিক ভেজাল করতে না পারে।",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.4348,
+    "confidence": 0.4593,
     "entailment_scores": {
-      "High": 0.4348,
-      "Medium": 0.4052,
-      "Low": 0.16
+      "High": 0.4593,
+      "Medium": 0.3229,
+      "Low": 0.2178
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1263,41 +1263,41 @@
     "text": "রাইট বলছেন গ্রামে লোডশেডিং হয় না, আপনাকে বিনিত অনুরোদ আপনার দাওয়াত বতমান সময়ে একমাস গ্রামে আসে আমার বাসায় বেড়াবেন,",
     "true_urgency": "Low",
     "predicted_urgency": "High",
-    "confidence": 0.5003,
+    "confidence": 0.4018,
     "entailment_scores": {
-      "High": 0.5003,
-      "Medium": 0.2499,
-      "Low": 0.2498
+      "High": 0.4018,
+      "Medium": 0.3386,
+      "Low": 0.2595
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
-    "needs_human_review": false,
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
+    "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "প্রশাসনের দৃষ্টি আকর্ষণ করছি ব্রাহ্মণবাড়িয়া নাসিরনগর পল্লী বিদ্যুতে অনেক বড় ধরনের একটা কালোবাজারি শুরু হয়েছে তাদের",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3796,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3783,
+      "Medium": 0.3796,
+      "Low": 0.2421
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "গতদিন আমি ব্রাহ্মণবাড়িয়া সরকারি হাসপাতালে আড়াইটা বাজে গিয়েছিলাম রোগী নিয়ে কাউন্টারে টিকেট কাটতে যাওয়ার পর আমাকে বলে আজকে কোন ডাক্তার নাই আপনি ভর্তি হলে টিকেট দিব না হলে চলে যান আমি রোগীর অবস্থা খারাপ হওয়াই বাধ্য হয়ে চলে এসে প্রাইভেট হসপিটালে ভর্তি করায় ব্রাহ্মণবাড়িয়া মানুষ সরকারি হাসপাতাল টা অব্যবস্থাপনা দেখার কেহ নাই",
     "true_urgency": "High",
-    "predicted_urgency": "High",
-    "confidence": 0.3336,
+    "predicted_urgency": "Medium",
+    "confidence": 0.4093,
     "entailment_scores": {
-      "High": 0.3336,
-      "Medium": 0.3335,
-      "Low": 0.3329
+      "High": 0.3627,
+      "Medium": 0.4093,
+      "Low": 0.228
     },
-    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1305,11 +1305,11 @@
     "text": "গ্রাম এলাকায় ঘন্টার পর ঘন্টা লোডশেডিং। ত্রিশ/চল্লিশ মিনিট পর পর দুই/তিন ঘন্টা কেনো?",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.3961,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3961,
+      "Medium": 0.3298,
+      "Low": 0.2741
     },
     "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
@@ -1318,14 +1318,14 @@
   {
     "text": "শহরের ময়লা আবর্জনা না ফেলে কর্মকর্তারা কর্মচারীদের কে নিয়ে ভ্রমণ করতে গেছে এজন্য শহরে ময়লা আবর্জনা জমি আছে",
     "true_urgency": "Medium",
-    "predicted_urgency": "Low",
-    "confidence": 0.3334,
+    "predicted_urgency": "Medium",
+    "confidence": 0.3609,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3334
+      "High": 0.3418,
+      "Medium": 0.3609,
+      "Low": 0.2973
     },
-    "selected_hypothesis": "এই সমস্যাটিতে কোন তাৎক্ষণিক বিপদ বা ঝুঁকি নেই।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1333,41 +1333,41 @@
     "text": "গুরতে গুরতে অজ্ঞান হয়ে পরিয়া জমাইবেন পানি পাইবেন না",
     "true_urgency": "Medium",
     "predicted_urgency": "Medium",
-    "confidence": 0.3333,
+    "confidence": 0.3983,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.3518,
+      "Medium": 0.3983,
+      "Low": 0.25
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এটি একটি গুরুত্বপূর্ণ নাগরিক ভোগান্তি যা স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "ভাই আমাদের এলাকায় এফ ব্লকে তালতলা বস্তি ও আদর্শনগর পানির অনেক সমস্যা তাই কর্তব্যরত পানি যারা আছে তাদের দৃষ্টি আকর্ষণ করছি",
     "true_urgency": "High",
-    "predicted_urgency": "Medium",
-    "confidence": 0.3335,
+    "predicted_urgency": "High",
+    "confidence": 0.4483,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3335,
-      "Low": 0.3331
+      "High": 0.4483,
+      "Medium": 0.3379,
+      "Low": 0.2138
     },
-    "selected_hypothesis": "এই অভিযোগটি একটি গুরুতর সমস্যা বর্ণনা করে যা দ্রুত সমাধান করা দরকার।",
+    "selected_hypothesis": "এই অভিযোগটি জননিরাপত্তার জন্য একটি তাৎক্ষণিক হুমকি বা জরুরি অবস্থা বর্ণনা করে।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
   {
     "text": "পনেরো নম্বর ওয়ার্ডের চেয়ারম্যান গলিতে আসেন নাহ কেনো আজকে মনে হয় কয়েক বছর থেকে ড্রেইন পরিষ্কার করা হয়না।",
     "true_urgency": "Medium",
-    "predicted_urgency": "Medium",
-    "confidence": 0.3334,
+    "predicted_urgency": "High",
+    "confidence": 0.3975,
     "entailment_scores": {
-      "High": 0.3333,
-      "Medium": 0.3334,
-      "Low": 0.3333
+      "High": 0.3975,
+      "Medium": 0.3543,
+      "Low": 0.2482
     },
-    "selected_hypothesis": "এই সমস্যাটি জনসাধারণের স্বাভাবিক জীবনযাত্রাকে ব্যাহত করছে।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1375,13 +1375,13 @@
     "text": "প্রতি উপজেলায় সরকারি হাসপাতালে গেলে ঔষধ লিখে দেয় বাহির থেকে কিনে আনতে বলে ।",
     "true_urgency": "Medium",
     "predicted_urgency": "High",
-    "confidence": 0.3334,
+    "confidence": 0.4073,
     "entailment_scores": {
-      "High": 0.3334,
-      "Medium": 0.3333,
-      "Low": 0.3333
+      "High": 0.4073,
+      "Medium": 0.3376,
+      "Low": 0.2551
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   },
@@ -1389,13 +1389,13 @@
     "text": "আমি আমার বাবাকে নিয়ে কয়েকদিন যাবত হাসপাতালে ছিলাম খুব বাজে অবস্থা আমাদের চিকিৎসা ব্যবস্থা",
     "true_urgency": "High",
     "predicted_urgency": "High",
-    "confidence": 0.3335,
+    "confidence": 0.4068,
     "entailment_scores": {
-      "High": 0.3335,
-      "Medium": 0.3333,
-      "Low": 0.3332
+      "High": 0.4068,
+      "Medium": 0.366,
+      "Low": 0.2272
     },
-    "selected_hypothesis": "এই সমস্যাটি অত্যন্ত বিপজ্জনক এবং তাৎক্ষণিক পদক্ষেপ প্রয়োজন।",
+    "selected_hypothesis": "এই সমস্যাটিতে তাৎক্ষণিক জরুরি প্রশাসনিক পদক্ষেপ গ্রহণ করা অত্যন্ত আবশ্যক।",
     "needs_human_review": true,
     "is_proxy_label": false
   }

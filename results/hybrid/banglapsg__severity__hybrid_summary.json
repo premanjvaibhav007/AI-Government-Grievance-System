@@ -1,0 +1,23 @@
+{
+  "experiment": "banglapsg__severity",
+  "selected_strategy": "Confidence Fallback (Strategy B, Primary=BERT)",
+  "validation_tuning": {
+    "soft_ensemble": {
+      "weight_bert": 1.0,
+      "val_f1": 0.4019444377388517,
+      "val_acc": 0.4189636163175303
+    },
+    "confidence_fallback": {
+      "primary": "BERT",
+      "threshold": 0.6421052631578947,
+      "val_f1": 0.40385627231890386,
+      "val_acc": 0.42668136714443217
+    }
+  },
+  "test_results": {
+    "accuracy": 0.415656,
+    "macro_f1": 0.397426,
+    "macro_precision": 0.408949,
+    "macro_recall": 0.400142
+  }
+}

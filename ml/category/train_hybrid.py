@@ -230,10 +230,20 @@ def main():
         nyc / "train.csv", nyc / "val.csv", nyc / "test.csv",
         "complaint_text", "category_id"
     )
+    results["nyc311_urgency_proxy"] = run_hybrid_experiment(
+        "nyc311__urgency_proxy",
+        nyc / "train.csv", nyc / "val.csv", nyc / "test.csv",
+        "complaint_text", "urgency_id"
+    )
     results["banglapsg_category"] = run_hybrid_experiment(
         "banglapsg__category",
         bang / "train.csv", bang / "val.csv", bang / "test.csv",
         "grievance_text", "category_id"
+    )
+    results["banglapsg_severity"] = run_hybrid_experiment(
+        "banglapsg__severity",
+        bang / "train.csv", bang / "val.csv", bang / "test.csv",
+        "grievance_text", "severity_id"
     )
 
     print("\n" + "=" * 60)

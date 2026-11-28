@@ -127,24 +127,25 @@ def collect_results() -> List[Dict]:
                 "Task Type": task_desc
             })
 
-        # 5. Hybrid Classifier (Category tasks only)
-        if "category" in exp_prefix:
-            hyb_test = load_json(HYBRID_DIR / f"{exp_prefix}__Hybrid__test_metrics.json")
-            hyb_sum  = load_json(HYBRID_DIR / f"{exp_prefix}__hybrid_summary.json")
-            if hyb_test:
-                strat = hyb_sum.get("selected_strategy", "Hybrid Ensemble") if hyb_sum else "Hybrid"
-                rows.append({
-                    "Dataset": ds,
-                    "Task": task,
-                    "Model": f"Hybrid Classifier ({strat})",
-                    "Val Acc": f"{hyb_sum['validation_tuning']['soft_ensemble']['val_acc']:.4f}" if hyb_sum else "N/A",
-                    "Val Macro-F1": f"{hyb_sum['validation_tuning']['soft_ensemble']['val_f1']:.4f}" if hyb_sum else "N/A",
-                    "Test Acc": f"{hyb_test['accuracy']:.4f}",
-                    "Test Macro-F1": f"{hyb_test['macro_f1']:.4f}",
-                    "Test Precision": f"{hyb_test['macro_precision']:.4f}",
-                    "Test Recall": f"{hyb_test['macro_recall']:.4f}",
-                    "Task Type": task_desc
-                })
+        # 5. Hybrid Classifier (Category and Severity tasks)
+        hyb_test = load_json(HYBRID_DIR / f"{exp_prefix}__Hybrid__test_metrics.json")
+        hyb_sum  = load_json(HYBRID_DIR / f"{exp_prefix}__hybrid_summary.json")
+        if hyb_test:
+            strat = hyb_sum.get("selected_strategy", "Hybrid Ensemble") if hyb_sum else "Hybrid"
+            val_a = hyb_sum.get("validation_tuning", {}).get("soft_ensemble", {}).get("val_acc", "N/A") if hyb_sum else "N/A"
+            val_f = hyb_sum.get("validation_tuning", {}).get("soft_ensemble", {}).get("val_f1", "N/A") if hyb_sum else "N/A"
+            rows.append({
+                "Dataset": ds,
+                "Task": task,
+                "Model": f"Hybrid Classifier ({strat})",
+                "Val Acc": f"{val_a:.4f}" if isinstance(val_a, float) else str(val_a),
+                "Val Macro-F1": f"{val_f:.4f}" if isinstance(val_f, float) else str(val_f),
+                "Test Acc": f"{hyb_test['accuracy']:.4f}",
+                "Test Macro-F1": f"{hyb_test['macro_f1']:.4f}",
+                "Test Precision": f"{hyb_test['macro_precision']:.4f}",
+                "Test Recall": f"{hyb_test['macro_recall']:.4f}",
+                "Task Type": task_desc
+            })
 
     # 6. NLI Urgency Zero-Shot Evaluations
     nli_bang = load_json(NLI_DIR / "banglapsg__NLI_urgency_metrics.json")

@@ -71,11 +71,8 @@ def evaluate_dataset_urgency(
     # Initialize predictor
     predictor = NLIUrgencyPredictor(model_name=model_name, language=language)
 
-    log.info("Running NLI zero-shot inference on %d samples ...", len(texts))
-    predictions = []
-    for t in tqdm(texts, desc=f"NLI Urgency ({dataset_name})"):
-        pred = predictor.predict_single(t)
-        predictions.append(pred)
+    log.info("Running vectorized NLI zero-shot batch inference on %d samples ...", len(texts))
+    predictions = predictor.predict_batch(texts, batch_size=16)
 
     y_pred_labels = [p["predicted_urgency"] for p in predictions]
     y_pred = [URGENCY_ORDER[p] for p in y_pred_labels]
